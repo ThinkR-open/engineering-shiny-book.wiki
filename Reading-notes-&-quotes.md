@@ -35,9 +35,60 @@ _Notes: not adding all the rules, just the one that might be useful_
 
 + Rule of Simplicity: Design for simplicity; add complexity only where you must.
 
+> Even more often (at least in the commercial software world) excessive complexity comes from project requirements that are based on the marketing fad of the month rather than the reality of what customers want or software can actually deliver. Many a good design has been smothered under marketing's pile of “checklist features” — features that, often, no customer will ever use.
+
++ Rule of Parsimony: Write a big program only when it is clear by demonstration that nothing else will do.
+
+> ‘Big’ here has the sense both of large in volume of code and of internal complexity. Allowing programs to get large hurts maintainability. Because people are reluctant to throw away the visible product of lots of work, large programs invite overinvestment in approaches that are failed or suboptimal.
+
++ Rule of Transparency: Design for visibility to make inspection and debugging easier.
+
+> Because debugging often occupies three-quarters or more of development time, work done early to ease debugging can be a very good investment. A particularly effective way to ease debugging is to design for transparency and discoverability.
+
+> A software system is transparent when you can look at it and immediately understand what it is doing and how. It is discoverable when it has facilities for monitoring and display of internal state so that your program not only functions well but can be seen to function well.
+
++ Rule of Robustness: Robustness is the child of transparency and simplicity.
+
+> Most software is fragile and buggy because most programs are too complicated for a human brain to understand all at once. When you can't reason correctly about the guts of a program, you can't be sure it's correct, and you can't fix it if it's broken.
+
+> It follows that the way to make robust programs is to make their internals easy for human beings to reason about.
+
++ Rule of Least Surprise: In interface design, always do the least surprising thing.
+
+> The easiest programs to use are those that demand the least new learning from the user — or, to put it another way, the easiest programs to use are those that most effectively connect to the user's pre-existing knowledge.
+
+> Therefore, avoid gratuitous novelty and excessive cleverness in interface design.
+
+> Pay attention to your expected audience. They may be end users, they may be other programmers, or they may be system administrators. What is least surprising can differ among these groups.
 
 
-> Rule of Least Surprise: In interface design, always do the least surprising thing.
+> Pay attention to tradition. The Unix world has rather well-developed conventions about things like the format of configuration and run-control files, command-line switches, and the like. These traditions exist for a good reason: to tame the learning curve. Learn and use them.
+
++ Rule of Silence: When a program has nothing surprising to say, it should say nothing.
+
+> Well-behaved Unix programs do their jobs unobtrusively, with a minimum of fuss and bother. Silence is golden.
+
++ Rule of Repair: Repair what you can — but when you must fail, fail noisily and as soon as possible.
+
+> Therefore, write your software to cope with incorrect inputs and its own execution errors as gracefully as possible. But when it cannot, make it fail in a way that makes diagnosis of the problem as easy as possible.
+
++ Rule of Optimization: Prototype before polishing. Get it working before you optimize it.
+
+> The most basic argument for prototyping first is Kernighan & Plauger's; “90% of the functionality delivered now is better than 100% of it delivered never”. Prototyping first may help keep you from investing far too much time for marginal gains.
+
+> A prematurely optimized portion of a design frequently interferes with changes that would have much higher payoffs across the whole design, so you end up with both inferior performance and excessively complex code.
+
+> get your design right with an un-optimized, slow, memory-intensive implementation before you try to tune. Then, tune systematically, looking for the places where you can buy big performance wins with the smallest possible increases in local complexity.
+
++ Rule of Extensibility: Design for the future, because it will be here sooner than you think.
+
+> Never assume you have the final answer.
+
+> When you design code, organize it so future developers will be able to plug new functions into the architecture without having to scrap and rebuild the architecture. This rule is not a license to add features you don't yet need; it's advice to write your code so that adding features later when you do need them is easy. 
+
+> You'll be there in the future too, maintaining code you may have half forgotten under the press of more recent projects. When you design for the future, the sanity you save may be your own.
+
+
 
 # Notes on Programming in C, Rob Pike
 
