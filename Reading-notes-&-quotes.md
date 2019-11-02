@@ -1,3 +1,9 @@
+# to read
+
+- Hints for Computer System Design https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/acrobat-17.pdf
+
+
+
 # Don't make me think, Steve Krug
 
 http://www.sensible.com/dmmt.html
