@@ -2,7 +2,21 @@
 
 - Hints for Computer System Design https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/acrobat-17.pdf
 
+- Classification and Definitions of Business Logic for End-User-Initiative Development http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=79E274E8EF8A15F443A45107BF848756?doi=10.1.1.304.4405&rep=rep1&type=pdf
 
+- UI-driven test-first development of interactive systems https://dl.acm.org/doi/abs/10.1145/1996461.1996515
+
+TDD 
+
++ [Results from a replicated experiment on the affective reactions of novice developers when applying test-driven development](https://arxiv.org/abs/2004.07524)
+
++ [Increasing Validity Through Replication: An Illustrative TDD Case](https://arxiv.org/abs/2004.05335)
+
++ [Attitudes, Beliefs, and Development Data Concerning Agile Software Development Practices](https://arxiv.org/abs/1903.01866)
+
++ [Improving Development Practices through Experimentation: an Industrial TDD Case](https://arxiv.org/abs/1809.01828)
+
++ [A Systematic Approach to Programming](https://arxiv.org/abs/1808.08989)
 
 # Don't make me think, Steve Krug
 
